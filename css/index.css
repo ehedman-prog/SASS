@@ -62,12 +62,12 @@ main {
   font-size: 22px;
   font-weight: bold;
 }
-.intro h1 {
+.intro__title {
   margin: 0;
   padding-right: 190px;
   font-size: 40px;
 }
-.intro span {
+.intro__highlight {
   color: #4A4FF2;
 }
 .intro__main {
@@ -84,6 +84,7 @@ main {
 }
 .intro__tagline {
   font-size: 18px;
+  font-weight: lighter;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -125,6 +126,40 @@ main {
           flex-direction: column;
 }
 .gallery__c3 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+.services__block {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: space-evenly;
+      -ms-flex-pack: space-evenly;
+          justify-content: space-evenly;
+}
+.services__list {
+  list-style: none;
+  font-weight: lighter;
+}
+
+.awards__block {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+}
+.awards__prizes {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
