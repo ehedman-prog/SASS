@@ -1,1 +1,72 @@
-  
+ @use 'fonts';
+
+ @import 'header';
+
+ body {
+     font-family: fonts.$main-font;
+ }
+
+ main {
+     display: flex;
+     align-items: center;
+     justify-content: space-evenly;
+     flex-direction: column;
+ }
+
+ .intro {
+
+     &__eyebrow {
+         color: #4A4FF2;
+         font-size: 22px;
+         font-weight: bold;
+     }
+
+     h1 {
+         margin: 0;
+         padding-right: 190px;
+         font-size: 40px;
+     }
+
+     span {
+         color: #4A4FF2;
+     }
+
+     &__main {
+         max-width: 100%;
+         display: flex;
+         flex-direction: row;
+         justify-content: space-around;
+     }
+
+     &__tagline {
+         font-size: 18px;
+         display: flex;
+         align-self: flex-end;
+     }
+
+ }
+
+ .gallery {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    img{
+        padding: 20px;
+    }
+
+    &__c1{
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__c2{
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__c3{
+        display: flex;
+        flex-direction: column;
+    }
+ }
