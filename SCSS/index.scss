@@ -1,19 +1,17 @@
  @use 'fonts';
 
  @import 'header';
+ @import 'footer';
+
+ $content-width: 1110px;
 
  body {
      font-family: fonts.$main-font;
  }
 
- main {
-     display: flex;
-     align-items: center;
-     justify-content: space-evenly;
-     flex-direction: column;
- }
-
  .intro {
+     max-width: $content-width;
+     margin-inline: auto;
 
      &__eyebrow {
          color: #4A4FF2;
@@ -32,10 +30,9 @@
      }
 
      &__main {
-         max-width: 100%;
          display: flex;
          flex-direction: row;
-         justify-content: space-around;
+         justify-content: space-between;
      }
 
      &__tagline {
@@ -48,62 +45,63 @@
  }
 
  .gallery {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
+     max-width: $content-width;
+     margin-inline: auto;
+     margin-top: 140px;
 
-    img{
-        padding: 20px;
-    }
+     display: flex;
+     flex-direction: row;
+     align-items: center;
+     
 
-    &__c1{
-        display: flex;
-        flex-direction: column;
-    }
+     img {
+         padding: 20px;
+     }
 
-    &__c2{
-        display: flex;
-        flex-direction: column;
-    }
+     &__c1 {
+         display: flex;
+         flex-direction: column;
+     }
 
-    &__c3{
-        display: flex;
-        flex-direction: column;
-    }
+     &__c2 {
+         display: flex;
+         flex-direction: column;
+     }
+
+     &__c3 {
+         display: flex;
+         flex-direction: column;
+     }
  }
 
- .services{
+ .services {
+     max-width: $content-width;
+     margin-inline: auto;
+     margin-top: 100px;
 
-    &__block{
-        display: flex;
-        justify-content: space-evenly;
-    }
+     &__block {
+         display: flex;
+         align-items: center;
+         justify-content: space-between;
+     }
 
-    &__list{
-        list-style: none;
-        font-weight: lighter;
-    }
+     &__list {
+         list-style: none;
+         font-weight: lighter;
+     }
 
  }
 
- .awards{
-    &__table{
-        
-    }
+ .awards {
+     max-width: $content-width;
+     margin-inline: auto;
+     margin-top: 100px;
+
+     &__block {
+         display: flex;
+         flex-direction: row;
+         justify-content: space-around;
+     }
 
 
-    &__block{
-        display: flex;
-        flex-direction: row;
-        justify-content: space-around;
-    }
-
-    &__prizes{
-        display: flex;
-        flex-direction: column;
-    }
-
-    &__row{
-        
-    }
  }
