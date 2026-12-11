@@ -105,6 +105,71 @@ footer {
   color: #4A4FF2;
 }
 
+footer {
+  margin-top: 60px;
+  margin-bottom: 100px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 1110px;
+  margin-inline: auto;
+}
+
+.nav__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+}
+.nav__item {
+  list-style: none;
+  margin-left: 30px;
+}
+.nav__link {
+  color: #111;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.nav__link:hover {
+  color: #4A4FF2;
+}
+
+.socials {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  font-size: 20px;
+}
+
+.fa-dribbble:hover {
+  color: #4A4FF2;
+}
+
+.fa-instagram:hover {
+  color: #4A4FF2;
+}
+
+.fa-twitter:hover {
+  color: #4A4FF2;
+}
+
 body {
   font-family: "Mulish", sans-serif;
 }
