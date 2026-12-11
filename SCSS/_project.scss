@@ -1,1 +1,46 @@
-@import 'footer';
+.hero {
+    max-width: $content-width;
+    margin-inline: auto;
+    display: flex;
+    margin-bottom: 60px;
+
+    &__textblock {
+        max-width: 635px;
+        padding-right: 140px;
+        font-size: 16px;
+        line-height: 26px;
+
+        &__table{
+            max-height: 345px;
+        }
+
+        &__row {
+            display: flex;
+            flex-direction: row;
+            font-size: 18px;
+            line-height: auto;
+        }
+    }
+
+    span {
+        font-weight: bolder;
+    }
+}
+
+.preview {
+    max-width: $content-width;
+    margin-inline: auto;
+    margin-bottom: 45px;
+    font-size: 16px;
+    line-height: 26px;
+
+    &__image{
+        margin-bottom: 45px;
+    }
+}
+
+.mini-gallery{
+    max-width: $content-width;
+    margin-inline: auto;
+    margin-bottom: 130px;
+}
