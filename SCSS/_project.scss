@@ -4,27 +4,37 @@
     display: flex;
     margin-bottom: 60px;
 
+    &__title{
+        font-size: 40px;
+        line-height: 55px;
+    }
+
     &__textblock {
-        max-width: 635px;
         padding-right: 140px;
         font-size: 16px;
         line-height: 26px;
-
-        &__table{
-            max-height: 345px;
-        }
-
-        &__row {
-            display: flex;
-            flex-direction: row;
-            font-size: 18px;
-            line-height: auto;
-        }
+        flex: 2;
     }
 
-    span {
+    &__table{
+        flex: 1;
+    }
+
+    &__row {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: row;
+        
+        font-size: 18px;
+    }
+
+    &__bold {
         font-weight: bolder;
     }
+}
+
+hr{
+    margin: 0;
 }
 
 .preview {
@@ -34,12 +44,12 @@
     font-size: 16px;
     line-height: 26px;
 
-    &__image{
+    &__image {
         margin-bottom: 45px;
     }
 }
 
-.mini-gallery{
+.mini-gallery {
     max-width: $content-width;
     margin-inline: auto;
     margin-bottom: 130px;
