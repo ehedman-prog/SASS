@@ -10,27 +10,45 @@ footer {
     margin-inline: auto;
 }
 
-.nav{
-    &__list{
+.nav {
+    &__list {
         display: flex;
         align-items: center;
         flex-direction: row;
-        
+
     }
 
-    &__item{
+    &__item {
         list-style: none;
         margin-left: 30px;
     }
 
-    &__link{
+    &__link {
         color: #111;
         font-size: 18px;
         font-weight: bold;
         text-decoration: none;
     }
 
-    &__link:hover{
-      color: #4A4FF2;  
+    &__link:hover {
+        color: #4A4FF2;
     }
+}
+
+.socials {
+    display: flex;
+    flex-direction: row;
+    font-size: 20px;
+}
+
+.fa-dribbble:hover {
+    color: #4A4FF2;
+}
+
+.fa-instagram:hover {
+    color: #4A4FF2;
+}
+
+.fa-twitter:hover{
+    color: #4A4FF2;
 }

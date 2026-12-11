@@ -82,6 +82,29 @@ footer {
   color: #4A4FF2;
 }
 
+.socials {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  font-size: 20px;
+}
+
+.fa-dribbble:hover {
+  color: #4A4FF2;
+}
+
+.fa-instagram:hover {
+  color: #4A4FF2;
+}
+
+.fa-twitter:hover {
+  color: #4A4FF2;
+}
+
 body {
   font-family: "Mulish", sans-serif;
 }
